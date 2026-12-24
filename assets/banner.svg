@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="100" r="160" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="100;130;100" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="220" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="220;180;220" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Decorative Network Flow (Background Layer) -->
+  <g stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1.5" fill="none">
+    <path d="M 60 260 Q 300 200 600 250 T 1140 230">
+      <animate attributeName="stroke-dashoffset" from="1000" to="0" dur="18s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 70 Q 350 110 650 60 T 1140 90" stroke="#a855f7" stroke-opacity="0.2">
+      <animate attributeName="stroke-dashoffset" from="0" to="1000" dur="22s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Pulse Nodes on Edges -->
+  <circle cx="110" cy="75" r="4" fill="#38bdf8" opacity="0.7">
+    <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1090" cy="235" r="4" fill="#c084fc" opacity="0.7">
+    <animate attributeName="r" values="3;6;3" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1060" cy="85" r="3.5" fill="#818cf8" opacity="0.6">
+    <animate attributeName="r" values="2.5;5;2.5" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Foreground Title & Subtitle (Protected with subtle dark backdrop) -->
+  <g>
+    <rect x="140" y="78" width="920" height="164" rx="14" fill="#0f172a" fill-opacity="0.55" stroke="#475569" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="600" y="142" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="0.5">
+      Awesome Enterprise HCM Suite
+    </text>
+    <rect x="420" y="158" width="360" height="3" rx="1.5" fill="url(#accentGrad)"/>
+    <text x="600" y="192" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1">
+      Core HRIS • Global Payroll • Talent &amp; ATS • Workforce Management • LMS
+    </text>
+    <text x="600" y="222" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#94a3b8">
+      Curated Ecosystem of Enterprise SaaS Platforms &amp; Open-Source HR Tech
+    </text>
+  </g>
+</svg>
